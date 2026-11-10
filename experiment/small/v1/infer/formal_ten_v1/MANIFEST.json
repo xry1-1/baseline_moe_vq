@@ -1,0 +1,23 @@
+{
+  "schema": "formal-ten-datasets-tools-v1",
+  "files": {
+    "run.sh": "99890a36bfb9584ae34ac1624f8f28817acaa72e51e1d521496c6bf7d4e68b3d",
+    "report.py": "363d9cd1bdccbe2bfefdfa8dc4e5663a4821cfb8ac505faf16654146b1e4ed2a",
+    "README.md": "11c731012b20d52d1eae1e248354ca3f35c18f8c7bbc91edbcce878bc1db1134"
+  },
+  "datasets": [
+    "ETTh1",
+    "ETTh2",
+    "weather",
+    "ETTm1",
+    "ETTm2",
+    "ArrowHead",
+    "Beef",
+    "Coffee",
+    "Fish",
+    "Trace"
+  ],
+  "evaluations": 20,
+  "scope": "full-TEST; static and jitrl; config unchanged from 64-case pilot",
+  "software_validation": "7 report fixtures and subprocess launcher fixture passed; no remote inference executed"
+}

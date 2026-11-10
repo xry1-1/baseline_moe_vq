@@ -1,0 +1,10 @@
+{
+  "schema": "moment-shared-data-reference-v1",
+  "mode": "read-only",
+  "cache_path_environment": "CACHE",
+  "default_pointer_relative_to_WORK": "base_a800_cache_path.txt",
+  "expected_schema": "moment-shared-data-v1",
+  "views": ["pretrain/train", "pretrain/val"],
+  "copy_or_resplit_shared_data": false,
+  "runtime_identity_file": "data/active_cache.json"
+}

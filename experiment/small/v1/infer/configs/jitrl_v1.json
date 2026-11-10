@@ -1,0 +1,25 @@
+{
+  "policy": {
+    "beta": 1.0,
+    "tau": 1.0,
+    "candidates": 4,
+    "neighbors": 8,
+    "min_support": 2,
+    "min_similarity": 0.8,
+    "max_kl": 0.02,
+    "max_changed_fraction": 0.05,
+    "max_distance_ratio": 1.5,
+    "memory_capacity": 8192
+  },
+  "proxy": {
+    "mask_ratio": 0.125,
+    "candidates": 4,
+    "max_channels": 1,
+    "seed": 13,
+    "reward_clip": 1.0,
+    "eps": 1e-8
+  },
+  "channel_chunk": 64,
+  "logits": "top4",
+  "classification_max_feature_drift": 0.05
+}

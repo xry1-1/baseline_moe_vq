@@ -1,0 +1,24 @@
+{
+  "schema": "jitrl-vq-infer-delivery-v1",
+  "date": "2026-11-09",
+  "files": {
+    "configs/jitrl_v1.json": "ac6e2ea1a9c52f25e6d2dd709a337f9cdf68a12821af36f08c1353a81313a0b7",
+    "docs/implementation_plan.md": "90e589273227379aa8f1dc94e209993071c01114915f1948c692bcadb15437fd",
+    "docs/verification.md": "e5cfd0d62e06d9625c803eb6a2521253d8434248ad5346d05d2dea8f979ef6b9",
+    "experience.py": "280bdb11b0d3cfeed79842e0dde7c9e5051976209b4f9e6bf2ae8e42ad82f817",
+    "proxy_reward.py": "9a4e2fa0bb270f8e86e58ef7693a17e4191aaf1b9ff93fef3c13a39370d8be5d",
+    "README.md": "1da3204178d01e0c4e071095b1e1a8084d0a5e442a97b0a89a27b000f49cc44b",
+    "recorder.py": "5d81fb0284eb6a876594a28dcf5da4d03c6c0d6a393c2e198a364b8ddae97297",
+    "run.py": "c5d922e6c92bf5610a328140a070c80b50d337787b27e844f87c85eb40802ab9",
+    "task_adapter.py": "28d7e4f1f0f5ffcaefde005878968eb5fd1389a378e7dc2b6bd78015a4f640bb",
+    "tests/test_end_to_end.py": "79bea122c15ae0eb0e59cd888c619d65f03f8b0651c09a181a9979fa5f183f6c",
+    "tests/test_execution.py": "83b139a57e72493c4ed601d34d32495057224e8b67045b76793dd4be4cc148b0",
+    "tests/test_policy.py": "ef7e63d35b0c5225d83666eb4b2231f359bea6e71bc83a8954d41cbfb1931fca",
+    "tests/test_runtime.py": "2f447f15f5a6a972a920e8b7c16d9f9a03d9c0c6f38e9aa179942c71ade89d9b",
+    "tests/test_tasks.py": "40192e6920bf6ec5830ea8ef757fe7245509f069afc522929103f583b7d6330d",
+    "vq_policy.py": "f56be39d415648822a5c9a99cea791f7934631254a154ca195c76e6577a8b253",
+    "vq_runtime.py": "136efe919ff7d3cf9dcae29c80525feffd5a903880ef4acf26881d42948f846c"
+  },
+  "scope": "Only baseline/experiment/small/v1/infer; no model weights, cache or results",
+  "scientific_evaluation": "Not run on A800; software tiny-model tests only"
+}

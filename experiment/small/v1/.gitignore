@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+/runs/*
+!/runs/.gitkeep
+/logs/*
+!/logs/.gitkeep
+/data/active_cache.json
+/data/cache_path.local.txt
+/tests/_scratch/
+/tests/_run_*/

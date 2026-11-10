@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-01",
+  "layout": "baseline/experiment/small/v1",
+  "pretrain_code_identity": "ca4403c5a579185fb764b322bfd18e1ad53dd80e10d8a456a07269926f37fe69",
+  "pretrain_python_unchanged": true,
+  "downstream_python_unchanged": 38,
+  "python_sources_311_parsed": 226,
+  "active_document_links_verified": 48,
+  "unified_entry": "scripts/run_experiment.sh",
+  "previous_verified_tests": {
+    "pretraining": 26,
+    "downstream": 15,
+    "tensorboard_bridge": 8
+  },
+  "formal_server_operations_performed": false,
+  "purpose": "Integrate downstream code, docs and read order without changing trained model semantics."
+}

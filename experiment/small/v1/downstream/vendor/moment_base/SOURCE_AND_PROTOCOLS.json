@@ -1,0 +1,194 @@
+{
+  "schema": "moment-base-source-and-protocols-v1",
+  "primary_paper": {
+    "title": "MOMENT: A Family of Open Time-series Foundation Models",
+    "version": "arXiv 2402.03885v3, 2024-10-10",
+    "url": "https://arxiv.org/html/2402.03885v3",
+    "canonical_publication": "https://proceedings.mlr.press/v235/goswami24a.html",
+    "references": {
+      "pretraining": "v3 section3.3",
+      "long_forecast": "v3 Table1, F1.1",
+      "short_forecast_settings": "v3 F1.2 Table20",
+      "short_transfer": "v3 F1.2 Table21",
+      "classification": "v3 F2",
+      "anomaly": "v3 F3",
+      "imputation": "v3 F4"
+    },
+    "version_warning": "Intermediate v1 Table12/13 checks are not v3 Table12/13. Use v3 Table20/21 for short forecasting."
+  },
+  "availability": {
+    "scope": "available_public_pile, not a claim to possess the full paper corpus",
+    "missing": ["FRED", "epidemic"],
+    "ucr_available": 91,
+    "ucr_paper_catalog": 95,
+    "scope_status": "source_conflict",
+    "evidence": "Controller source inventory; actual committed cache missing_branches and planner missing rows are additionally exported without imputing absent datasets.",
+    "pretraining_exclusions": "Do not infer downstream-only exclusions remove pretraining membership.",
+    "downstream_exclusions": ["UEA/FaceDetection", "UEA/InsectWingbeat"]
+  },
+  "comparison": {
+    "unqualified_same_paper_scores": false,
+    "paper_baselines_supplied": false,
+    "direct_delta": null,
+    "requirements": ["actual paper row and model size", "source and target transfer identity", "normalization and units", "target-only versus all-channel protocol", "zero-shot versus linear-probe", "metric and oracle conventions", "full verified TEST membership"],
+    "m4_holdout": "Approved M4 source fit to unseen40% M4 target is an available-public-data extension. It is neither a paper-identical M4 row nor a replacement for FRED.",
+    "horizons": "Keep 96/192/336/720 and ILI24/36/48/60. Main paper setting explicitly mentions96/720 and ILI24/60; intermediate horizons are common benchmark/default completion extensions.",
+    "all_channel": "User requested all long-forecast channels, overriding paper F1.1 target-only comparison. No across-channel attention is added.",
+    "metrics": "No average across jobs, horizons, datasets, modes, channel protocols or units is emitted. Per-element sums/counts determine regression values; classification uses full-case correct/count."
+  },
+  "provenance_statuses": ["paper_explicit", "official_code", "implementation_choice", "user_override", "source_conflict"],
+  "controller_rulings": [
+    {
+      "id": "base_dimensions",
+      "status": "paper_explicit",
+      "value": "Base12 layers, d_model768,12 heads, d_ff3072; seq512 and patch8",
+      "evidence": "v3 architecture/training sections; configs/model_paper_base.json"
+    },
+    {
+      "id": "gated_gelu_and_actual_parameter_count",
+      "status": "official_code",
+      "value": "gated-gelu from native FLAN-T5 config; expected actual initialized count137953160, not rounded paper125M",
+      "evidence": "Read-only native MOMENT model/config and Task1/Task4 validation; configs/model_paper_base.json. No pretrained weight download or alternate architecture."
+    },
+    {
+      "id": "pretraining_budget",
+      "status": "paper_explicit",
+      "value": "2 epochs, effective batch2048, mask30%, AdamW, BF16, gradient checkpointing, clip5, LR1e-4 to1e-5 cosine",
+      "evidence": "v3 section3.3; configs/pretrain.json"
+    },
+    {
+      "id": "microbatch_and_accumulation",
+      "status": "implementation_choice",
+      "value": "Initial256 microbatch times8 accumulation realizes2048; successful optimizer updates define steps; tails retained and loss weighted by hidden observed elements",
+      "evidence": "configs/pretrain.json; pretraining/engine.py, pretraining/train.py"
+    },
+    {
+      "id": "downstream_scheduler",
+      "status": "implementation_choice",
+      "value": "Head-only successful-update inclusive-endpoint cosine; do not infer paper provenance from pretraining cosine. Official task configs may use OneCycle. Zero-target batches are disclosed; terminal rate need not be reached after skipped batches.",
+      "evidence": "downstream/neural.py and forecast.py/reconstruction.py settings; Task6/7 reports"
+    },
+    {
+      "id": "long_head_hyperparameters",
+      "status": "official_code",
+      "value": "Adam, logical batch16, LR1e-4,5 epochs; national_illness10 epochs. Minimum LR1e-5 is the package's implementation choice; channel chunk64 is a memory execution choice.",
+      "evidence": "Official long-horizon task config and Task6 settings contract; downstream/forecast.py"
+    },
+    {
+      "id": "short_head_settings",
+      "status": "paper_explicit",
+      "value": "F1.2 Table20 initial LR.002 and maximum5 or10 epochs",
+      "evidence": "v3 F1.2 Table20, controller recheck; actual task binding stores selected5 annual/quarterly/monthly epochs"
+    },
+    {
+      "id": "short_loss_and_minimum_lr",
+      "status": "official_code",
+      "value": "Official linear_probing_short_horizon.yaml loss_type=smape, original units. Missing targets are excluded elementwise; zero/zero contributes0. Terminal LR1e-5 and missing-value weighting are implementation choices, not paper claims.",
+      "evidence": "Task6 controller source check; downstream/forecast.py settings/metric_protocol"
+    },
+    {
+      "id": "short_transfer_mapping",
+      "status": "paper_explicit",
+      "value": "v3 Table21 M4 source to M3; FRED source to M3/M4; M4 source to M4 is dash",
+      "evidence": "v3 F1.2 Table21"
+    },
+    {
+      "id": "m4_available_data_extension",
+      "status": "user_override",
+      "value": "Retain approved M4 source to unseen40% M4 holdout. Preserve actual source job, fit commit and target cache identity. FRED absence stays missing.",
+      "evidence": "Controller approved available-public-data protocol; downstream/catalog.py and forecast.py"
+    },
+    {
+      "id": "classification_scaling",
+      "status": "source_conflict",
+      "value": "Prepared fixed512 representation uses official TRAIN-only per-position scaling. Legacy upstream pre-resize/TEST-fit scaling is intentionally not inherited.",
+      "evidence": "Controller ruling; data/protocols.py, data/cache.py; Task2/3 reports"
+    },
+    {
+      "id": "classification_svm",
+      "status": "official_code",
+      "value": "Native per-channel patch mean, concatenate d_model features per channel; RBF SVM nine-C TRAIN-only CV with folds at most5, full TRAIN refit, complete official TEST, no implicit10000 sample cap",
+      "evidence": "downstream/classification.py metric_protocol and fit metadata.cv; Task7 report"
+    },
+    {
+      "id": "short_classification_pooling_fallback",
+      "status": "implementation_choice",
+      "value": "If no fully observed8-point patch exists, average encoded native patches containing any observed point. Such partial patches are learned mask tokens; observed partial values are not claimed to influence embeddings. Fit embeddings metadata records fallback counts. Padding stays invalid; no-observation channels fail explicitly.",
+      "evidence": "downstream/classification.py LIMITATION/extract and fit metadata.embeddings; Task7 report"
+    },
+    {
+      "id": "downstream_only_exclusions",
+      "status": "user_override",
+      "value": "FaceDetection and InsectWingbeat omitted only from downstream; classification extensions require explicit catalog selection",
+      "evidence": "configs/downstream.json, downstream/catalog.py"
+    },
+    {
+      "id": "anomaly_six_to_one",
+      "status": "source_conflict",
+      "value": "Controller selects6:1 TRAIN/VAL protocol rather than upstream per-series special ratio behavior; disclose before comparing scores",
+      "evidence": "Controller ruling; data/protocols.py; Task2/3 reports"
+    },
+    {
+      "id": "anomaly_pooling",
+      "status": "official_code",
+      "value": "Observed max pooling for values and OR for labels; preserve original index ranges. Retention of partial final bins/windows is an implementation correction rather than upstream tail truncation.",
+      "evidence": "Controller source audit; data/cache.py and reconstruction.py metric_protocol"
+    },
+    {
+      "id": "downstream_stride",
+      "status": "implementation_choice",
+      "value": "TRAIN/VAL stride1, TEST512 nonoverlapping with retained tail and original target ownership; no duplicate anomaly timestamps",
+      "evidence": "data/cache.py, data/protocols.py; Task3/7 reports"
+    },
+    {
+      "id": "partial_patch_observed_only_mask",
+      "status": "implementation_choice",
+      "value": "Score only hidden naturally observed elements in complete eligible native patches. Partial-patch observed points remain visible; do not promote missing positions to observed or silently discard cases.",
+      "evidence": "downstream/reconstruction.py MaskedDataset and metadata.partial_observed_visible; Task7 report"
+    },
+    {
+      "id": "linear_probe_eval_backbone",
+      "status": "implementation_choice",
+      "value": "Frozen backbone always eval; only native head train. Zero-shot uses an explicit pretrained-head fit envelope with fit_performed=false and new_fit_steps0, not a newly fitted head.",
+      "evidence": "model.py configure_linear_probe, downstream/neural.py and reconstruction.py"
+    },
+    {
+      "id": "all_channel_forecast",
+      "status": "user_override",
+      "value": "Evaluate all channels with per-element MSE/MAE, independent native channel processing and bounded chunks64. No OT-only selection or across-channel attention.",
+      "evidence": "configs/downstream.json; downstream/forecast.py; user/controller ruling"
+    },
+    {
+      "id": "anomaly_reference_metrics",
+      "status": "official_code",
+      "value": "Pinned official get_anomaly_detection_metrics entry uses n_splits100, VUS opt/thre250 and TEST-label oracle span. Preserve statuses/warnings and source SHA; undefined or uncomputed metrics remain null. Reconstruction MSE is a separate metric family.",
+      "evidence": "downstream/reconstruction.py reference_metrics and metric_reference.protocol; no reference module is imported during collection"
+    },
+    {
+      "id": "normalization_and_metric_units",
+      "status": "implementation_choice",
+      "value": "Committed cache TRAIN-only scaler reused for long forecasts/reconstruction; short forecasts use original units, classification uses prepared TRAIN scaling. These separate protocols are never pooled for a delta.",
+      "evidence": "data/cache.py and each TEST binding.metric_protocol/scaler_identity"
+    },
+    {
+      "id": "collection_and_unknown_times",
+      "status": "implementation_choice",
+      "value": "Independently verified complete TEST commits export even when an invocation was interrupted. Deduplicate exact planned job/commit. No timing is inferred from group time or a crash tail; undefined values are empty CSV/null JSON.",
+      "evidence": "downstream/collect.py, Task9 contract"
+    }
+  ],
+  "task10_execution_disclosures": {
+    "validation_batching": "Pretrain VAL buffers at most configured micro_batch eligible rows across loader boundaries. Fixed per-sample SHA-seeded CPU generators preserve masks, observed-only FP32 SSE/count and full sample accounting; FP32 batched summation is tolerance-equivalent, not claimed bitwise identical.",
+    "warning_accounting": "Pinned reference metric warning category/message/line counts stream immediately without retaining every repeated warning object. Exact metric, NumPy policy and uncapped VUS remain unchanged.",
+    "manual_launch": "Only explicit CLI execution starts work. run-all requires independently verified committed final before five dataset workers and collection; explicit --resume is required for an existing run.",
+    "timing": "current_step_loss and recent<=1000 window_loss/time are separate. estimated_total_update_seconds covers optimizer updates only; full active-pretraining estimate remains unknown until required overheads are measured. Downstream ETA, downtime and crash tail are not inferred.",
+    "integrity_scope": "SHA and metadata bindings detect mismatch/partial publication; they do not authenticate an adversary rewriting an entire run. Per-job scientific time remains null."
+  },
+  "validation": {
+    "software_fixtures": "Local Windows CPU synthetic tests only; native tests elsewhere may initialize tiny CPU models and inspect existing CUDA RNG metadata.",
+    "scientific_experiments": "unmeasured",
+    "production_a6000": "unmeasured",
+    "linux_process_and_durability": "unmeasured on local Windows",
+    "real_corpus_test_coverage": "unknown until actual committed TEST artifacts and independent cache coverage verify; launch or group status alone is not completion evidence"
+  }
+}

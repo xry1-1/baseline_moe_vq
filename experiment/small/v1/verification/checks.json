@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-29",
+  "layout": "experiment/small/v1",
+  "tests_passed": 26,
+  "test_command": "python -B -m unittest discover -s experiment/small/v1/tests -v",
+  "python_grammar": "3.11",
+  "python_sources_parsed": 82,
+  "local_runtime": {
+    "python": "3.13.5",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.4.0",
+    "os": "Windows"
+  },
+  "server_reference": {
+    "python": "3.11",
+    "torch": "2.4.0+cu121",
+    "transformers": "4.33.3"
+  },
+  "checks": [
+    "engine masked loss and gradient accumulation",
+    "read-only actual tiny shared-cache contract",
+    "full tiny one-epoch vs pause/resume equality and canonical CSV",
+    "final checkpoint repair",
+    "frozen version-local imports and relocated inspection",
+    "run output containment"
+  ],
+  "recognizable_credential_matches": 0,
+  "formal_server_training_started": false,
+  "limitation": "Local software fixture tests only; target A800 runtime and bash syntax require server preflight.",
+  "data_policy": "Reuse external immutable prepared cache, no copied dataset or split/scaler refit."
+}

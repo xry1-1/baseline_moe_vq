@@ -1,0 +1,10 @@
+# Reference of the already configured A800 environment. Do not reinstall blindly.
+# Python 3.11.10; torch 2.4.0+cu121 comes from the server image.
+numpy==1.25.2
+scipy==1.11.4
+transformers==4.33.3
+huggingface-hub==0.24.7
+tokenizers==0.13.3
+safetensors==0.4.2
+scikit-learn==1.3.1
+joblib==1.3.2
