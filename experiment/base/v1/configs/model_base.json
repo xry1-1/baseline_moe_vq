@@ -1,0 +1,23 @@
+{
+  "transformer_backbone": "google/flan-t5-base",
+  "d_model": 768,
+  "d_ff": 3072,
+  "d_kv": 64,
+  "num_layers": 12,
+  "num_heads": 12,
+  "feed_forward_proj": "gated-gelu",
+  "vocab_size": 32128,
+  "dropout_rate": 0.1,
+  "layer_norm_epsilon": 1e-6,
+  "initializer_factor": 1.0,
+  "relative_attention_num_buckets": 32,
+  "relative_attention_max_distance": 128,
+  "seq_len": 512,
+  "patch_len": 8,
+  "patch_stride_len": 8,
+  "patch_dropout": 0.1,
+  "head_dropout": 0.1,
+  "add_positional_embedding": true,
+  "value_embedding_bias": false,
+  "orth_gain": 1.41
+}
