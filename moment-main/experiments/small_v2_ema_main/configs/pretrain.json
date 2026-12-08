@@ -1,0 +1,32 @@
+{
+  "epochs": 2,
+  "seed": 13,
+  "seq_len": 512,
+  "patch_len": 8,
+  "mask_ratio": 0.3,
+  "effective_batch": 2048,
+  "optimizer": "AdamW",
+  "betas": [0.9, 0.999],
+  "weight_decay": 0.05,
+  "epsilon": 1e-8,
+  "clip_grad_norm": 5.0,
+  "initial_lr": 0.0001,
+  "final_lr": 0.00001,
+  "warmup_steps": 0,
+  "schedule": "cosine over all logical batches of two finite epochs",
+  "precision": "bfloat16",
+  "gradient_checkpointing": false,
+  "initialization": "random, all parameters trainable",
+  "objective": "masked valid-point MSE + 1.0 * VQ loss + 0.01 * MoE balancing loss",
+  "vq_configuration": "configs/vq_ema.json",
+  "mask_policy": "unchanged v2-ema: full-observed-patch-uniform-ceil-keep-partial-visible-v1",
+  "engineering_defaults": {
+    "micro_batch": 256,
+    "workers": 5,
+    "val_batch": 256,
+    "print_every": 1000,
+    "save_every": 1000,
+    "validation": "full VAL at each epoch, same seed and mask every time",
+    "invalid_row_policy": "legacy EMA: consume but exclude rows without hidden full-patch targets"
+  }
+}

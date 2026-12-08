@@ -1,0 +1,198 @@
+{
+  "schema": "main-small-selected-evaluation-source-v1",
+  "previous_protocol": "VQ Small selected downstream 9 datasets / 21 jobs",
+  "native_model": "containing Main project momentfm; no Research or bundled model runtime",
+  "changes": "new Main checkpoint/model adapters; existing protocols; added progress logs; collector descriptions updated",
+  "vendor": {
+    "moment_base/__init__.py": {
+      "previous_sha256": "062d929dfbb1b1a3d651247b9f85f3f14418439df4bc56db853a949dd73fe798",
+      "release_sha256": "062d929dfbb1b1a3d651247b9f85f3f14418439df4bc56db853a949dd73fe798",
+      "changed": false
+    },
+    "moment_base/common.py": {
+      "previous_sha256": "bbb26b353304386f6a8d3d3af1a13f700b271bed350cdcbdf8ecf8978209ae90",
+      "release_sha256": "bbb26b353304386f6a8d3d3af1a13f700b271bed350cdcbdf8ecf8978209ae90",
+      "changed": false
+    },
+    "moment_base/configs/__init__.py": {
+      "previous_sha256": "2b4ffab6265e482aeecd611b994b174b16d97d70218ac25b3fd0c41e070dff73",
+      "release_sha256": "2b4ffab6265e482aeecd611b994b174b16d97d70218ac25b3fd0c41e070dff73",
+      "changed": false
+    },
+    "moment_base/configs/catalog.json": {
+      "previous_sha256": "14bc9825203a0e4a7117f0db7fc6f9bf08dedb3d7d31eccbfc4fe5e4fb7f8913",
+      "release_sha256": "14bc9825203a0e4a7117f0db7fc6f9bf08dedb3d7d31eccbfc4fe5e4fb7f8913",
+      "changed": false
+    },
+    "moment_base/configs/downstream.json": {
+      "previous_sha256": "93f10b79c0c09faad7c9785ac09004f305a41f1d41ded02ff45b3b5417108c8b",
+      "release_sha256": "93f10b79c0c09faad7c9785ac09004f305a41f1d41ded02ff45b3b5417108c8b",
+      "changed": false
+    },
+    "moment_base/configs/model_paper_base.json": {
+      "previous_sha256": "db3d6dc3da849482f0d8bee1bf2d45c2f2a2b81899cfd2f0587a719a293f0d1b",
+      "release_sha256": "db3d6dc3da849482f0d8bee1bf2d45c2f2a2b81899cfd2f0587a719a293f0d1b",
+      "changed": false
+    },
+    "moment_base/configs/model_paper_small.json": {
+      "previous_sha256": "5239b2f2a83b3627caf5b84b1598f69fec6089f076a6ceea6bb3e72b56fe3f3f",
+      "release_sha256": "5239b2f2a83b3627caf5b84b1598f69fec6089f076a6ceea6bb3e72b56fe3f3f",
+      "changed": false
+    },
+    "moment_base/configs/pretrain.json": {
+      "previous_sha256": "bc3e3d8440982bd2c0dcc785edfd2e892bc396cdf70ef66f802e6987bc68c785",
+      "release_sha256": "bc3e3d8440982bd2c0dcc785edfd2e892bc396cdf70ef66f802e6987bc68c785",
+      "changed": false
+    },
+    "moment_base/data/__init__.py": {
+      "previous_sha256": "746e120e6f025de8443c6b09f95478320c1e648218b4255ebc50472e61756f81",
+      "release_sha256": "746e120e6f025de8443c6b09f95478320c1e648218b4255ebc50472e61756f81",
+      "changed": false
+    },
+    "moment_base/data/cache.py": {
+      "previous_sha256": "b1a612e39cf7861cdd53164036a007043a73a87d281cd5e1687454475f92012e",
+      "release_sha256": "b1a612e39cf7861cdd53164036a007043a73a87d281cd5e1687454475f92012e",
+      "changed": false
+    },
+    "moment_base/data/materialize.py": {
+      "previous_sha256": "68155ceb94190e57606a22dadf8bd435118c387209092e43a17f4f418aea5834",
+      "release_sha256": "68155ceb94190e57606a22dadf8bd435118c387209092e43a17f4f418aea5834",
+      "changed": false
+    },
+    "moment_base/data/parsers.py": {
+      "previous_sha256": "45bb837cbcecd647e67e1789440ecf2ab05e0afa8573517796e061984bdb58f6",
+      "release_sha256": "45bb837cbcecd647e67e1789440ecf2ab05e0afa8573517796e061984bdb58f6",
+      "changed": false
+    },
+    "moment_base/data/prepare.py": {
+      "previous_sha256": "e9ada20b24d0ff96b05803c9924937ae079b70da08b6d2f3b19375b5b03fdee1",
+      "release_sha256": "e9ada20b24d0ff96b05803c9924937ae079b70da08b6d2f3b19375b5b03fdee1",
+      "changed": false
+    },
+    "moment_base/data/protocols.py": {
+      "previous_sha256": "1e4be43771750fe02f39f451978a89576008877d2497d263f4089d22b75d5af5",
+      "release_sha256": "1e4be43771750fe02f39f451978a89576008877d2497d263f4089d22b75d5af5",
+      "changed": false
+    },
+    "moment_base/data/sampler.py": {
+      "previous_sha256": "b2a6283c5d94bdc23e0408928ba0c328dcdd19839886ee45bafbf926dd15775a",
+      "release_sha256": "b2a6283c5d94bdc23e0408928ba0c328dcdd19839886ee45bafbf926dd15775a",
+      "changed": false
+    },
+    "moment_base/data/storage.py": {
+      "previous_sha256": "f04b935281972044fdac9313bf4876145612a6be032a9e54b1169894ff0b9572",
+      "release_sha256": "f04b935281972044fdac9313bf4876145612a6be032a9e54b1169894ff0b9572",
+      "changed": false
+    },
+    "moment_base/data/tables.py": {
+      "previous_sha256": "3e18b309945f65ccd9806a7a44205a7104d5cbda774237d1b2a28938e75c5391",
+      "release_sha256": "3e18b309945f65ccd9806a7a44205a7104d5cbda774237d1b2a28938e75c5391",
+      "changed": false
+    },
+    "moment_base/downstream/__init__.py": {
+      "previous_sha256": "9f8328f3ac474262fd60a56e8d880b8521fd6f1bdcb70751d6c2bba2c0f3a9ff",
+      "release_sha256": "9f8328f3ac474262fd60a56e8d880b8521fd6f1bdcb70751d6c2bba2c0f3a9ff",
+      "changed": false
+    },
+    "moment_base/downstream/artifacts.py": {
+      "previous_sha256": "2f7ce5a54ca2c3e6a9576a22dffd76ba089142f9b2870c08b0e87a8b947f8e6c",
+      "release_sha256": "2f7ce5a54ca2c3e6a9576a22dffd76ba089142f9b2870c08b0e87a8b947f8e6c",
+      "changed": false
+    },
+    "moment_base/downstream/catalog.py": {
+      "previous_sha256": "7f89f5bcfbbf50d8ab3e6bc8cfb6ef599751f678fa4e33341bfba4b555f909c4",
+      "release_sha256": "7f89f5bcfbbf50d8ab3e6bc8cfb6ef599751f678fa4e33341bfba4b555f909c4",
+      "changed": false
+    },
+    "moment_base/downstream/classification.py": {
+      "previous_sha256": "07281d39041885c1ef1e3a00bf9e68ee72dd622e97f9f60f7b992b49590fd65d",
+      "release_sha256": "0f2e194eb29244bcf9d54208c0853984d0ab405ffb98e498262d3478ea60db51",
+      "changed": true
+    },
+    "moment_base/downstream/collect.py": {
+      "previous_sha256": "d53354eff20d5184ed69287bb0c3bf2b1a533bc0a28204822eaaaba0f4137a96",
+      "release_sha256": "0af0713fd7d475e0e557bd95b1b4bf1b80e9be53d7c08565adbe1d2f06d7478a",
+      "changed": true
+    },
+    "moment_base/downstream/forecast.py": {
+      "previous_sha256": "825d82a8adf74b9d980c1ec368c74bd31fc4c18ec5e35c1a6e0c25f268abb674",
+      "release_sha256": "825d82a8adf74b9d980c1ec368c74bd31fc4c18ec5e35c1a6e0c25f268abb674",
+      "changed": false
+    },
+    "moment_base/downstream/neural.py": {
+      "previous_sha256": "f4c75a7a4937c7b911c6c6b383330822d0c94cdcf69e4b8cae05b17a8739e430",
+      "release_sha256": "f79fe685cff2b74fca2aef59d5cfe3ec0d4b5cd72acc0226a4d1b2a5018febe4",
+      "changed": true
+    },
+    "moment_base/downstream/reconstruction.py": {
+      "previous_sha256": "c4e77e21e3ccb4ec3f316b9103a55eb3a631ffa070e5d8d8f7d8ba2d6ef0984a",
+      "release_sha256": "c4e77e21e3ccb4ec3f316b9103a55eb3a631ffa070e5d8d8f7d8ba2d6ef0984a",
+      "changed": false
+    },
+    "moment_base/downstream/run_parallel.py": {
+      "previous_sha256": "155b108350da00023de30d3e58e458d17914f5172762c029be09408c3c73c70e",
+      "release_sha256": "155b108350da00023de30d3e58e458d17914f5172762c029be09408c3c73c70e",
+      "changed": false
+    },
+    "moment_base/downstream/worker.py": {
+      "previous_sha256": "777eaa795ea758c297babb99ec2b48d21cdf7f6744cad909e1966edb9c31727f",
+      "release_sha256": "07b3bc8c013e89bc5498eea519bda33870a34a9f9f8a481ac324d40550c78a30",
+      "changed": true
+    },
+    "moment_base/model.py": {
+      "previous_sha256": "5982a879dd92388df661c0d7b7e4c81268d04017bbc0559164db2f10416c77d9",
+      "release_sha256": "5982a879dd92388df661c0d7b7e4c81268d04017bbc0559164db2f10416c77d9",
+      "changed": false
+    },
+    "moment_base/pretraining/__init__.py": {
+      "previous_sha256": "c9983ab63458b40439a47bbe8970a56772a5d5d5a96f2cdac325a1ae40a6ee16",
+      "release_sha256": "c9983ab63458b40439a47bbe8970a56772a5d5d5a96f2cdac325a1ae40a6ee16",
+      "changed": false
+    },
+    "moment_base/pretraining/engine.py": {
+      "previous_sha256": "46c358cdbe052bde7d8bf8091c0bfa834cef5ee5c315653500b472c65f6b0fc1",
+      "release_sha256": "46c358cdbe052bde7d8bf8091c0bfa834cef5ee5c315653500b472c65f6b0fc1",
+      "changed": false
+    },
+    "moment_base/pretraining/timing.py": {
+      "previous_sha256": "a935a849c955efb9b9ed278eded3e4a172339c26ea87876393d84f2916f05e13",
+      "release_sha256": "a935a849c955efb9b9ed278eded3e4a172339c26ea87876393d84f2916f05e13",
+      "changed": false
+    },
+    "moment_base/pretraining/train.py": {
+      "previous_sha256": "18d71a137e05dbf2cda5ae6adf1cfc9bf4657e4b1480754884c5d574326cf173",
+      "release_sha256": "18d71a137e05dbf2cda5ae6adf1cfc9bf4657e4b1480754884c5d574326cf173",
+      "changed": false
+    },
+    "moment_base/recovery/__init__.py": {
+      "previous_sha256": "eed6c4093d449b36fa13a442ca911d4b3dcbe434ad067b3531ae08de8dcbfce3",
+      "release_sha256": "eed6c4093d449b36fa13a442ca911d4b3dcbe434ad067b3531ae08de8dcbfce3",
+      "changed": false
+    },
+    "moment_base/recovery/checkpoints.py": {
+      "previous_sha256": "513a42ce3deecce2a9aa4507ebbfe9fb87ffb4e8cada5d7452d76eb09af8d0b1",
+      "release_sha256": "513a42ce3deecce2a9aa4507ebbfe9fb87ffb4e8cada5d7452d76eb09af8d0b1",
+      "changed": false
+    },
+    "moment_base/recovery/resume.py": {
+      "previous_sha256": "730cd3808b8cd2dcbb220176d43051e6698963b55bb6cf44d6fc7e1d6710989d",
+      "release_sha256": "730cd3808b8cd2dcbb220176d43051e6698963b55bb6cf44d6fc7e1d6710989d",
+      "changed": false
+    },
+    "moment_base/scripts/__init__.py": {
+      "previous_sha256": "acf3a34220ec585ec5cb8e005fc6578428a224f82b7c3ae8f3940cc5626c8e36",
+      "release_sha256": "acf3a34220ec585ec5cb8e005fc6578428a224f82b7c3ae8f3940cc5626c8e36",
+      "changed": false
+    },
+    "moment_base/scripts/run.py": {
+      "previous_sha256": "04688390346812ff15a44feeef95596b43cbcc4893f4a19089f13f96f6566e56",
+      "release_sha256": "04688390346812ff15a44feeef95596b43cbcc4893f4a19089f13f96f6566e56",
+      "changed": false
+    },
+    "moment_base/SOURCE_AND_PROTOCOLS.json": {
+      "previous_sha256": "0a9f0f640d9df38b50b131fc5078152d6ffc2aab44a618dc919e7928e9ead789",
+      "release_sha256": "0a9f0f640d9df38b50b131fc5078152d6ffc2aab44a618dc919e7928e9ead789",
+      "changed": false
+    }
+  }
+}

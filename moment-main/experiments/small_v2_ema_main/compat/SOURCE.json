@@ -1,0 +1,88 @@
+{
+  "description": "Legacy v2-ema algorithms copied without importing Research MOMENT; no algorithm body changes",
+  "files": {
+    "vq_vae.py": {
+      "source_file": "D:\\Codex\\2026-11-20\\moment-vvm-20261120-md-epoch1-epoch2-2\\work\\v2_training_variants\\experiment\\small\\v1\\source\\moment\\models\\layers\\vq_vae.py",
+      "source_sha256": "a046a81ac39ebc5ed77edba92463a74923110585ab5be1893a03fdb88e3fe946",
+      "copied_sha256": "a046a81ac39ebc5ed77edba92463a74923110585ab5be1893a03fdb88e3fe946",
+      "modification": "byte-exact",
+      "imports_rewritten": [],
+      "non_import_ast_equal": true
+    },
+    "moe_block.py": {
+      "source_file": "D:\\Codex\\2026-11-20\\moment-vvm-20261120-md-epoch1-epoch2-2\\work\\v2_training_variants\\experiment\\small\\v1\\source\\moment\\models\\layers\\moe_block.py",
+      "source_sha256": "787aa897eee389d55c0292b1c26865706b53538d97c3df6d8174e0edf1f22ee9",
+      "copied_sha256": "787aa897eee389d55c0292b1c26865706b53538d97c3df6d8174e0edf1f22ee9",
+      "modification": "byte-exact",
+      "imports_rewritten": [],
+      "non_import_ast_equal": true
+    },
+    "legacy_engine.py": {
+      "source_file": "D:\\Codex\\2026-11-20\\moment-vvm-20261120-md-epoch1-epoch2-2\\work\\v2_training_variants\\experiment\\small\\v1\\engine.py",
+      "source_sha256": "ff70e913996d85a8e279f103178aa16cc8be119928f5f35c0410bfa7496d26a7",
+      "copied_sha256": "ff70e913996d85a8e279f103178aa16cc8be119928f5f35c0410bfa7496d26a7",
+      "modification": "byte-exact",
+      "imports_rewritten": [],
+      "non_import_ast_equal": true
+    },
+    "task_data.py": {
+      "source_file": "D:\\Codex\\2026-11-20\\moment-vvm-20261120-md-epoch1-epoch2-2\\work\\v2_training_variants\\experiment\\small\\v2\\data.py",
+      "source_sha256": "d8652f0370174868bdd434b1fba2eee279d9b389c965ec65ef2d6a46030de5c6",
+      "copied_sha256": "d8652f0370174868bdd434b1fba2eee279d9b389c965ec65ef2d6a46030de5c6",
+      "modification": "byte-exact",
+      "imports_rewritten": [],
+      "non_import_ast_equal": true
+    },
+    "recast.py": {
+      "source_file": "D:\\Codex\\2026-11-20\\moment-vvm-20261120-md-epoch1-epoch2-2\\work\\v2_training_variants\\experiment\\small\\v2\\recast.py",
+      "source_sha256": "38ce373612e7a35188a87359f5fbd7b24f2f699a8cca7d549d07219cb2bcc3f9",
+      "copied_sha256": "38ce373612e7a35188a87359f5fbd7b24f2f699a8cca7d549d07219cb2bcc3f9",
+      "modification": "byte-exact",
+      "imports_rewritten": [],
+      "non_import_ast_equal": true
+    },
+    "task_vq.py": {
+      "source_file": "D:\\Codex\\2026-11-20\\moment-vvm-20261120-md-epoch1-epoch2-2\\work\\v2_training_variants\\experiment\\small\\v2\\task_vq.py",
+      "source_sha256": "6a86e7c4f0540b4e49c65dbff295caf126f24a9e37fe22fa3a745c8f6142f261",
+      "copied_sha256": "fe957d8dbcbfa51e319cfb78bf215fd94c3a5381c5325e07734f9775245f1b35",
+      "modification": "import-only",
+      "imports_rewritten": [
+        [
+          "from moment.models.layers.vq_vae import VQOutput",
+          "from .vq_vae import VQOutput"
+        ],
+        [
+          "from recast import refresh_codebook",
+          "from .recast import refresh_codebook"
+        ]
+      ],
+      "non_import_ast_equal": true
+    },
+    "ema_task_vq.py": {
+      "source_file": "D:\\Codex\\2026-11-20\\moment-vvm-20261120-md-epoch1-epoch2-2\\work\\v2_training_variants\\experiment\\small\\v2-ema\\ema_task_vq.py",
+      "source_sha256": "76d9e5064d441acba404c9e27c6bd5008da22f01a91f55ba74edaaa53dfdc67f",
+      "copied_sha256": "7ea1498b8bc31993d71ce5964ffd3d9141952de89846c88846cfdeb8e29a487b",
+      "modification": "import-only",
+      "imports_rewritten": [
+        [
+          "from small.v2.task_vq import TaskVQ",
+          "from .task_vq import TaskVQ"
+        ]
+      ],
+      "non_import_ast_equal": true
+    },
+    "training_engine.py": {
+      "source_file": "D:\\Codex\\2026-11-20\\moment-vvm-20261120-md-epoch1-epoch2-2\\work\\v2_training_variants\\experiment\\small\\v2\\training_engine.py",
+      "source_sha256": "a0a813e86b93d016d0247b17116aca1f8fdb0912ee607e5294d88e1052dfc374",
+      "copied_sha256": "ffdd393c6a27a1aa78c6617f7f010b0c891efc2f511e03415f9bef27fa27a766",
+      "modification": "import-only",
+      "imports_rewritten": [
+        [
+          "from small.v1 import engine as v1",
+          "from . import legacy_engine as v1"
+        ]
+      ],
+      "non_import_ast_equal": true
+    }
+  }
+}

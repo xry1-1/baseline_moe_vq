@@ -1,0 +1,17 @@
+{
+  "vq_latent_dim": 64,
+  "vq_initial_codebook_size": 256,
+  "vq_commitment_cost": 0.25,
+  "vq_loss_coef": 1.0,
+  "moe_num_experts": 8,
+  "moe_top_k": 2,
+  "moe_aux_loss_coef": 0.01,
+  "ema_decay": 0.99,
+  "ema_update_on_hit": true,
+  "refresh_every_on_hit": 1,
+  "refresh_every_buffered": 5000,
+  "enable_gradient_checkpointing": false,
+  "mask_policy": "full-observed-patch-uniform-ceil-keep-partial-visible-v1",
+  "task_codebooks": "unchanged compat.task_data.build_tasks and TaskView",
+  "refresh_policy": "unchanged EMATaskVQ.refresh after successful optimizer update; hit codes only"
+}

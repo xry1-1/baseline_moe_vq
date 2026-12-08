@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "scope": "one real Small BF16 CUDA optimizer update on 8 synthetic cached QA windows",
+  "source": {
+    "model_file": "D:\\pycharm2025\\DHI\\moment-main\\moment-main\\momentfm\\models\\moment.py",
+    "model_sha256": "70510f443376c9e15bc41326cf7ed3374b1f9e43d9cda2ac448e6004c0943820",
+    "model_source_files": {
+      "momentfm/__init__.py": "0033283cb70e30266d5bd647ebdcc1790f2cd7f2b4f87987b10a0f271565b16d",
+      "momentfm/common.py": "e86ff8dd5eb25f9e3ba03a197c71f16d5bdd4398cb6a1b5b8c049bfa9c9a53b7",
+      "momentfm/data/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "momentfm/data/anomaly_detection_dataset.py": "cd04faa8d6f7ef052527012d597dfdd0740be7d5eeb6da8bf12130acb583de22",
+      "momentfm/data/base.py": "1cd9cdc43d0ea733dee71d10b0d694d6aae31f5e9650880993b961294cad15e7",
+      "momentfm/data/classification_dataset.py": "a8408d10c66f3fc1b509f0bbfc36c624f5a3843419c6a0445874efe8baef9722",
+      "momentfm/data/informer_dataset.py": "31545a02a7c087aa9e6fe3353132b7507e920bc5093a793351973c43f66f111f",
+      "momentfm/data/ptbxl_classification_dataset.py": "4171a5130d210d5b2ee22a0a57635e4f9ec44a1045f70bb8564865875e5e8e4d",
+      "momentfm/data/synthetic_data.py": "5f741b434bb758fa0ae9bbcd958557210922bb2c33ad10744500640aaa1e9aa1",
+      "momentfm/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "momentfm/models/layers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "momentfm/models/layers/embed.py": "404d0bd3ed918e9cce74fc8c3fe2d1b2232af885e2c0838e986fd32268732bc0",
+      "momentfm/models/layers/revin.py": "6456a7ec7c3070401070b5d24254367999dd706f43cf610faf1af0fef70b2f26",
+      "momentfm/models/moment.py": "70510f443376c9e15bc41326cf7ed3374b1f9e43d9cda2ac448e6004c0943820",
+      "momentfm/models/statistical_classifiers.py": "e6ffde7103eba798281da95970ba39f481cbcb317a4ebeda79d0ac2542379cae",
+      "momentfm/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "momentfm/utils/anomaly_detection_metrics.py": "e6b8ab4ff93c3cc66fc292e9d953ebf0800f0252e8f2569136da279f04cf2995",
+      "momentfm/utils/data.py": "c8b06fb75ee7cc364fd0a04e0701c03e071debbe71352746f5b5d4e1526fd1dc",
+      "momentfm/utils/forecasting_metrics.py": "838fbc5f8c17e4325439600abd7b70a0192a754d0ec1016f5df156e93ef779d7",
+      "momentfm/utils/masking.py": "56be1b4e973e5dab6569c9e78d59c8abfeaf5be5675c83eb9aa4d530d0696506",
+      "momentfm/utils/utils.py": "03780299bb334fa9c0beffb1181521789e4fbe500d617312d70ed6c00ed5d87f"
+    },
+    "architecture": {
+      "num_layers": 6,
+      "num_heads": 8,
+      "d_ff": 2048,
+      "d_model": 512
+    },
+    "total_parameters": 41630984,
+    "trainable_parameters": 41630984,
+    "t5_config_sha256": "58b147b50a47a2cb71457f6184d72b791b45671421758d4474ae70882e4e1570"
+  },
+  "device": "NVIDIA GeForce RTX 5080",
+  "torch": "2.11.0+cu128",
+  "gradient_checkpointing": true,
+  "weight_changes": {
+    "embedding": true,
+    "encoder": true,
+    "head": true
+  },
+  "seconds": 15.879330300002039,
+  "peak_allocated_bytes": 598867456,
+  "metrics": {
+    "active_rows": 8,
+    "no_context_rows": 0,
+    "no_target_rows": 0,
+    "hidden_count": 1216,
+    "squared_error_sum": 5874.263916015625,
+    "loss": 4.830809141460218,
+    "reconstruction_loss": 4.830809141460218,
+    "gradient_norm": 98.88839721679688,
+    "optimizer_step_applied": true
+  }
+}

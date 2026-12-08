@@ -1,0 +1,26 @@
+{
+  "schema": "small-v2-ema-main-five-seed-evaluation-provenance-v1",
+  "date": "2026-12-06",
+  "native_main_model_sha256": "70510f443376c9e15bc41326cf7ed3374b1f9e43d9cda2ac448e6004c0943820",
+  "anomaly_metric_reference_sha256": "1c50c56c19944aead21fdddef67f9bff68fad3728310a7d38f9368224a66673c",
+  "native_and_training_sources": "Loaded from the deployed moment-main and original small_v2_ema_main experiment; byte hashes and training runtime versions verified against the checkpoint binding. Not bundled in this overlay.",
+  "protocol_source": "Same version-local vendor/moment_base/downstream task and collector files as moment-small-main selected evaluation",
+  "unchanged_protocol_files": ["classification.py", "forecast.py", "reconstruction.py", "neural.py", "collect.py"],
+  "vendor_edit": "worker.expected_bindings uses context.evaluation_seed for the anomaly MaskedDataset identity, matching the unchanged reconstruction task configuration seed.",
+  "new_code": ["seed_policy.py", "selected_plan.py", "seed_worker.py", "multiseed.py", "run_multiseed.py", "aggregate.py", "run.sh"],
+  "adapted_code": ["checkpoint_adapter.py", "eval_common.py", "model_adapter.py"],
+  "evaluation": {
+    "seeds": [13, 14, 15, 16, 17],
+    "same_pretrained_checkpoint": true,
+    "jobs_per_seed": 21,
+    "total_jobs": 105,
+    "concurrent_seed_workers": 5,
+    "dataset_workers_per_seed": 1,
+    "nested_dataset_workers": 0,
+    "additional_codebook_probes": 0,
+    "pretraining_weights_and_ema_frozen": true,
+    "svm_cv_shuffle": false,
+    "sample_standard_deviation_ddof": 1
+  },
+  "local_validation_limit": "Random 173M QA checkpoint and synthetic cache on Windows RTX5080; no formal dataset performance or A800 five-model throughput claim. Linux Bash/tmux/flock execution remains user-executed."
+}

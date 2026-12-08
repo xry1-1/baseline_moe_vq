@@ -1,0 +1,16 @@
+{
+  "schema": "moment-base-paper-downstream-v1",
+  "seed": 13,
+  "workers": 5,
+  "group_by": "dataset",
+  "nested_workers": 0,
+  "long_forecast_channels": "all",
+  "protocol_extension": "User explicitly overrides paper F1.1 with all-channel long forecasting; channel-independent native attention is retained.",
+  "classification_embedding_dimension": "model.d_model",
+  "classification_sample_cap": null,
+  "excluded_datasets": ["UEA/FaceDetection", "UEA/InsectWingbeat"],
+  "linear_probe_backbone_mode": "eval",
+  "linear_probe_head_mode": "train",
+  "dropout_implementation_choice": "Frozen LP backbone stays in eval; only the head trains with its configured dropout.",
+  "test_requires_verified_fit": true
+}

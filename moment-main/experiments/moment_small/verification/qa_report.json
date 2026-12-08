@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "tests_run": 20,
+  "passed": 19,
+  "failed": [],
+  "errors": [],
+  "skipped": [
+    {
+      "test": "test_data.DataTests.test_spawn_workers_read_both_splits_without_consuming_parent_rng",
+      "reason": "Windows sandbox prevents multiprocessing named pipes"
+    }
+  ],
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "scope": "experiment QA only; real committed synthetic cache and Tiny dropout model for finite two-epoch recovery tests",
+  "experiment_python_sha256": {
+    "data.py": "6c98d128873704f8d4181d172131d40cbd4373d13dd4f6f9c4c8ae92baabd639",
+    "engine.py": "c5a04549c1a19ef14ee8fb7576ac7fa036603720fc4cfd0e16276de1a4b44048",
+    "model.py": "8e83d9df69beec5c6bb933231acb41aa2887aaf72ae1464ce4c8eab7d6bb481a",
+    "train.py": "e594ea5bd83496ebaf4db2a4ba410e30911d873a84b4a50359c4282387ffb7e7",
+    "vendor/cache/moment_base/__init__.py": "062d929dfbb1b1a3d651247b9f85f3f14418439df4bc56db853a949dd73fe798",
+    "vendor/cache/moment_base/common.py": "bbb26b353304386f6a8d3d3af1a13f700b271bed350cdcbdf8ecf8978209ae90",
+    "vendor/cache/moment_base/data/__init__.py": "746e120e6f025de8443c6b09f95478320c1e648218b4255ebc50472e61756f81",
+    "vendor/cache/moment_base/data/cache.py": "b1a612e39cf7861cdd53164036a007043a73a87d281cd5e1687454475f92012e",
+    "vendor/cache/moment_base/data/protocols.py": "1e4be43771750fe02f39f451978a89576008877d2497d263f4089d22b75d5af5",
+    "vendor/cache/moment_base/data/sampler.py": "9f8f75c0806f54654c0e510d196eed1a6ace6751ffe6fb261abd0efe4c9e3932",
+    "vendor/cache/moment_base/data/storage.py": "f04b935281972044fdac9313bf4876145612a6be032a9e54b1169894ff0b9572",
+    "vendor/cache/moment_base/data/tables.py": "3e18b309945f65ccd9806a7a44205a7104d5cbda774237d1b2a28938e75c5391"
+  }
+}

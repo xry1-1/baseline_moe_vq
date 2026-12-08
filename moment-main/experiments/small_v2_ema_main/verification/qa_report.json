@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "tests_run": 16,
+  "passed": 16,
+  "failed": [],
+  "errors": [],
+  "skipped": [],
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "scope": "actual Main adapter and old EMA equivalence; CPU Tiny+real task-bank/cache/loss recovery; not production training",
+  "experiment_python_sha256": {
+    "compat/__init__.py": "45b93fdc02faf6e9c951c8bb843388ca041897721b9ca4033870871c4de3f82d",
+    "compat/ema_task_vq.py": "7ea1498b8bc31993d71ce5964ffd3d9141952de89846c88846cfdeb8e29a487b",
+    "compat/legacy_engine.py": "ff70e913996d85a8e279f103178aa16cc8be119928f5f35c0410bfa7496d26a7",
+    "compat/moe_block.py": "787aa897eee389d55c0292b1c26865706b53538d97c3df6d8174e0edf1f22ee9",
+    "compat/recast.py": "38ce373612e7a35188a87359f5fbd7b24f2f699a8cca7d549d07219cb2bcc3f9",
+    "compat/task_data.py": "d8652f0370174868bdd434b1fba2eee279d9b389c965ec65ef2d6a46030de5c6",
+    "compat/task_vq.py": "fe957d8dbcbfa51e319cfb78bf215fd94c3a5381c5325e07734f9775245f1b35",
+    "compat/training_engine.py": "ffdd393c6a27a1aa78c6617f7f010b0c891efc2f511e03415f9bef27fa27a766",
+    "compat/vq_vae.py": "a046a81ac39ebc5ed77edba92463a74923110585ab5be1893a03fdb88e3fe946",
+    "data.py": "1a859837391c04083eb86cf779738fe7246f8ebdc9847e5fb6587536790275ad",
+    "engine.py": "44844a7ec242c5929c5a5c33dc21a62fdf1b16f25cf4d598bb8f4271c052bff0",
+    "model.py": "642ada06142cdebb0be5b35ae25784eb17639c4b17a2a346b53d647cf1bb846d",
+    "train.py": "25b78393f51dcf681c9f9888cfb6afe379e3db9a66e95cada33d7aca3f6adcfe",
+    "vendor/cache/moment_base/__init__.py": "062d929dfbb1b1a3d651247b9f85f3f14418439df4bc56db853a949dd73fe798",
+    "vendor/cache/moment_base/common.py": "bbb26b353304386f6a8d3d3af1a13f700b271bed350cdcbdf8ecf8978209ae90",
+    "vendor/cache/moment_base/data/__init__.py": "746e120e6f025de8443c6b09f95478320c1e648218b4255ebc50472e61756f81",
+    "vendor/cache/moment_base/data/cache.py": "b1a612e39cf7861cdd53164036a007043a73a87d281cd5e1687454475f92012e",
+    "vendor/cache/moment_base/data/protocols.py": "1e4be43771750fe02f39f451978a89576008877d2497d263f4089d22b75d5af5",
+    "vendor/cache/moment_base/data/sampler.py": "9f8f75c0806f54654c0e510d196eed1a6ace6751ffe6fb261abd0efe4c9e3932",
+    "vendor/cache/moment_base/data/storage.py": "f04b935281972044fdac9313bf4876145612a6be032a9e54b1169894ff0b9572",
+    "vendor/cache/moment_base/data/tables.py": "3e18b309945f65ccd9806a7a44205a7104d5cbda774237d1b2a28938e75c5391"
+  }
+}
