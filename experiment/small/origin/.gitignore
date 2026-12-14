@@ -1,0 +1,4 @@
+/runs/
+/records/
+/tensorboard/
+!/research/.env
